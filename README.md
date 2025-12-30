@@ -1,4 +1,4 @@
-# Context-Aware Personality Neuron Editing for LLMs
+# Beyond Static Personas: Situational Personality Steering for Large Language Models
 
 Context-aware, dynamic personality neuron editing . The method discovers that personality expression is highly context-dependent and adapts neuron editing per topic using cosine similarity and softmax fusion.
 
@@ -19,7 +19,7 @@ Question → Activation direction → Cosine match to topic dictionaries
 ## Repository Structure
 
 ```
-topicpersona/
+IRIS/
 ├── README.md
 ├── requirements.txt
 │
@@ -116,7 +116,7 @@ Notes:
 
 ```bibtex
 @article{yourname2025contextaware,
-  title={Context-Aware Personality Neuron Editing for Large Language Models},
+  title={Beyond Static Personas: Situational Personality Steering for Large Language Models},
   author={Your Name and Collaborators},
   journal={arXiv preprint arXiv:XXXX.XXXXX},
   year={2025}
