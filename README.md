@@ -112,22 +112,4 @@ Notes:
 - BFI answers: `outputs/bfi_evaluation/Trait/Trait_{gamma}.json` and `Trait_reversed_{gamma}.json`
 - GPT-4 scores: `outputs/gpt4_scores/gamma_X/{personality,fluency}/*.json`
 
-## Citation
 
-```bibtex
-@article{yourname2025contextaware,
-  title={Beyond Static Personas: Situational Personality Steering for Large Language Models},
-  author={Your Name and Collaborators},
-  journal={arXiv preprint arXiv:XXXX.XXXXX},
-  year={2025}
-}
-```
-
-## License
-
-MIT License. See [LICENSE](LICENSE).
-
-## Contact
-
-- Email: your.email@example.com
-- Issues: GitHub Issues
