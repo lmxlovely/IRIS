@@ -1,6 +1,6 @@
 # Beyond Static Personas: Situational Personality Steering for Large Language Models
 
-Context-aware, dynamic personality neuron editing . The method discovers that personality expression is highly context-dependent and adapts neuron editing per topic using cosine similarity and softmax fusion.
+This repository is the official implementation of our paper "Beyond Static Personas: Situational Personality Steering for Large Language Models".
 
 ## Highlights
 
